@@ -10,12 +10,16 @@ Se concede permiso para visualizar, descargar y compilar este código fuente exc
 **Restricciones:**
 - No está permitido modificar, adaptar ni crear obras derivadas a partir de este código.
 - No está permitido redistribuir, republicar, sublicenciar ni vender copias de este código o de sus binarios compilados.
-- No está permitido atribuirse la autoría de este proyecto ni de ninguna parte de su código 
+- No está permitido atribuirse la autoría de este proyecto ni de ninguna parte de su  código.
 
- ____  _   _ ____ ___ _  __
-|  _ \| | | | __ )_ _| |/ /
-| |_) | | | |  _ \| || ' / 
-|  _ <| |_| | |_) | || . \ 
-|_| \_\\___/|____/___|_|\_\
-  By Deybbi
++--------------------------------------------+
+
+|   #####   ##   ##  #####   ######  ##  ##  |
+|   ##  ##  ##   ##  ##  ##    ##    ## ##   |
+|   #####   ##   ##  #####     ##    ####    |
+|   ##  ##  ##   ##  ##  ##    ##    ## ##   |
+|   ##  ##   #####   #####   ######  ##  ##  |
++--------------------------------------------+
+                  By Deybbi
+
 
