@@ -12,3 +12,10 @@ Se concede permiso para visualizar, descargar y compilar este código fuente exc
 - No está permitido redistribuir, republicar, sublicenciar ni vender copias de este código o de sus binarios compilados.
 - No está permitido atribuirse la autoría de este proyecto ni de ninguna parte de su código fuente.
 
+██████╗ ██╗   ██╗██████╗ ██╗██╗  ██╗      ██████╗ ███████╗
+██╔══██╗██║   ██║██╔══██╗██║██║ ██╔╝     ██╔═══██╗██╔════╝
+██████╔╝██║   ██║██████╔╝██║█████╔╝█████╗██║   ██║███████╗
+██╔══██╗██║   ██║██╔══██╗██║██╔═██╗╚════╝██║   ██║╚════██║
+██║  ██║╚██████╔╝██████╔╝██║██║  ██╗     ╚██████╔╝███████║
+╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝╚═╝  ╚═╝      ╚═════╝ ╚══════╝
+                        By Deybbi
