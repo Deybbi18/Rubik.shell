@@ -1,0 +1,10 @@
+void command_help(void);
+void command_system(void);
+void command_shutdown(void);
+void command_clear(void);
+void command_date(void);
+void command_whoami(void);
+void command_hostname(void);
+void command_uptime(void);
+void command_kernel(void);
+void command_diskinfo(void);
