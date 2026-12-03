@@ -1,5 +1,5 @@
 ## Rubik.Shell
-Rubik.Shell es un Shell tipo linux es SOURCE VALIABLE voy a lanzar versiones mas nuevas comandos nuevos y en el futuro se ira transformado en un sistema operativo el codigo es privado tienen permiso para descargarlo y usarlo pero no el permiso de distribuirlo o modificarlo ATENCION por favor
+Rubik.Shell es un Shell tipo linux es SOURCE AVALIABLE voy a lanzar versiones mas nuevas comandos nuevos y en el futuro se ira transformado en un sistema operativo el codigo es privado tienen permiso para descargarlo y usarlo pero no el permiso de distribuirlo o modificarlo ATENCION por favor
 
 <img width="1254" height="1254" alt="1000168791" src="https://github.com/user-attachments/assets/1faddaa8-a8a8-4624-9a25-ee962fdbff6e" />
 
